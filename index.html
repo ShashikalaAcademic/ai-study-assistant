@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-powered learning companion by Apinrotech Academy.">
+  <title>AI Study Assistant | Apinrotech Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="Apinrotech Academy home">
+        <span class="brand-mark">A</span>
+        <span><strong>Apinrotech</strong><small>ACADEMY</small></span>
+      </a>
+
+      <div class="sidebar-label">STUDY WORKSPACE</div>
+      <nav class="tool-nav" aria-label="Study tools">
+        <button class="nav-btn active" data-action="chat"><span>✦</span> AI Chat</button>
+        <button class="nav-btn" data-action="summarize"><span>▤</span> Summarize Notes</button>
+        <button class="nav-btn" data-action="quiz"><span>☷</span> Quiz Generator</button>
+        <button class="nav-btn" data-action="explain"><span>◎</span> Explain a Topic</button>
+        <button class="nav-btn" data-action="planner"><span>▦</span> Study Planner</button>
+        <button class="nav-btn" data-action="flashcards"><span>▣</span> Flashcards</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="mini-brand">Learn <i>•</i> Create <i>•</i> Innovate</div>
+        <small>AI Study Assistant · v1.0</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">A</span><strong>Apinrotech Academy</strong></div>
+        <div class="topbar-title">STUDENT WORKSPACE</div>
+        <div class="online-status"><span></span> Ready to learn</div>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">YOUR PERSONAL LEARNING COMPANION</p>
+          <h1>Learn smarter, <span>every day.</span></h1>
+          <p class="welcome-copy">Ask questions, understand difficult topics and turn your study notes into useful learning resources.</p>
+        </div>
+        <div class="welcome-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="brain">✧</div></div>
+      </section>
+
+      <section class="section-heading">
+        <div><h2>What would you like to do?</h2><p>Choose a tool to get started.</p></div>
+      </section>
+
+      <section class="tools-grid" aria-label="AI study tools">
+        <button class="tool-card selected" data-action="chat"><span class="tool-icon violet">✦</span><strong>AI Chat</strong><small>Ask questions and explore ideas.</small></button>
+        <button class="tool-card" data-action="summarize"><span class="tool-icon blue">▤</span><strong>Summarize Notes</strong><small>Turn long notes into key points.</small></button>
+        <button class="tool-card" data-action="quiz"><span class="tool-icon orange">☷</span><strong>Quiz Generator</strong><small>Practise with multiple-choice questions.</small></button>
+        <button class="tool-card" data-action="explain"><span class="tool-icon green">◎</span><strong>Explain a Topic</strong><small>Make difficult concepts easier.</small></button>
+        <button class="tool-card" data-action="planner"><span class="tool-icon pink">▦</span><strong>Study Planner</strong><small>Build a simple 7-day study plan.</small></button>
+        <button class="tool-card" data-action="flashcards"><span class="tool-icon teal">▣</span><strong>Flashcards</strong><small>Review important facts and terms.</small></button>
+      </section>
+
+      <section class="workspace">
+        <div class="workspace-top">
+          <div><p class="eyebrow">AI LEARNING TOOL</p><h2 id="toolTitle">AI Chat</h2></div>
+          <label class="language-select">Response language
+            <select id="language" aria-label="Response language">
+              <option value="Sinhala">Sinhala</option>
+              <option value="English">English</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="input-label" id="inputLabel" for="userInput">What would you like to learn today?</label>
+        <textarea id="userInput" maxlength="12000" placeholder="Type your question here..."></textarea>
+        <div class="input-meta"><span id="charCount">0 / 12,000</span><span>Tip: Include the topic and your learning level.</span></div>
+
+        <div class="generate-row">
+          <p>✧ Powered by Generative AI</p>
+          <button id="generateBtn" class="primary-btn"><span>✦</span> Generate response</button>
+        </div>
+
+        <div id="loading" class="loading hidden" role="status" aria-live="polite"><span class="loader"></span><span>Working on your learning response...</span></div>
+
+        <section class="result-card" aria-live="polite">
+          <div class="result-heading"><div><span class="result-symbol">✧</span><strong>AI Generated Result</strong></div><button id="copyBtn" class="copy-btn" type="button">Copy result</button></div>
+          <div id="result" class="result-content"><p class="empty-result">Your result will appear here. Choose a tool and enter your question or study notes to begin.</p></div>
+        </section>
+        <p class="disclaimer">AI can make mistakes. Always check important information with trusted learning materials.</p>
+      </section>
+
+      <footer>© <span id="year"></span> Apinrotech Academy. Learn · Create · Innovate.</footer>
+    </main>
+  </div>
+</body>
+</html>
